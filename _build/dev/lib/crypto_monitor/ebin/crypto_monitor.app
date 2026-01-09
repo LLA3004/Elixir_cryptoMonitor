@@ -1,0 +1,1 @@
+{application,crypto_monitor,[{modules,['Elixir.CryptoMonitor']},{optional_applications,[]},{applications,[kernel,stdlib,elixir,logger]},{description,"crypto_monitor"},{registered,[]},{vsn,"0.1.0"}]}.
